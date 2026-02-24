@@ -1,0 +1,5 @@
+Uber Receipt
+Date: 2026-02-24
+Pickup: Hermannplatz
+Total: 18.50 EUR
+Payment: Visa

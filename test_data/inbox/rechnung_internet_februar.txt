@@ -1,0 +1,4 @@
+Rechnung
+Leistungszeitraum: Februar 2026
+Betrag: 49,99 EUR
+Kundennummer: 123456
